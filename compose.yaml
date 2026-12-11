@@ -1,0 +1,5 @@
+services:
+  demo:
+    image: python:3.12-alpine
+    command: [python, -m, http.server, '8000']
+    ports: ['127.0.0.1:8000:8000']

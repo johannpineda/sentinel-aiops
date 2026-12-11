@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.terraform/
+*.tfstate*
+*.tfplan
+*.log
+*.auto.tfvars
+*.tfvars
+!example.tfvars
